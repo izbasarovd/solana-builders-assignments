@@ -1,0 +1,10 @@
+Creating account 7Nx7HrT2Kn5ebzT8WUx8L2Luad87sphSYCkwzvLh3UnV
+
+Signature: 2Cz22LQzDtidyDuBEDiF8wM9TcuEQb7JsCx78DT5qXLyEw9Yfw9hxhpRHS1x1uwgDrCSKDMrbzJJm51moJiKqY6B
+
+Minting 1000000 tokens
+  Token: BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+  Recipient: 7Nx7HrT2Kn5ebzT8WUx8L2Luad87sphSYCkwzvLh3UnV
+
+Signature: 2hnFHR4crwwHm6FFKCYCfcoRWHBtsL5QGCccnVJiHJpqjkhHpUCNshFDMDL8q8BZxJTWQzjfZ5o8aEXqzEGZQo4i
+

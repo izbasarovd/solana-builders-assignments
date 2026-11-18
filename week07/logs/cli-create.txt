@@ -1,0 +1,14 @@
+Creating token BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP under program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb
+To initialize metadata inside the mint, please run `spl-token initialize-metadata BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP <YOUR_TOKEN_NAME> <YOUR_TOKEN_SYMBOL> <YOUR_TOKEN_URI>`, and sign with the mint authority.
+
+Address:  BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+Decimals:  6
+
+Signature: 2nHATwLrV6y5ZBkiuihYNC2KrQLrZ3afSg3oXM4W7i9nEJ76SELUGj7D48947YPfij3vVSa9SVwHbXcw3mFAY7cN
+
+
+Signature: kmVL9CrQgT27Rfrj69XPMyePo7Jc9S2ZBfPoELQCvcTiZuobr2zFe5gRoyBz5fCiExfXWxce1QuZU7f1JBEegGG
+
+
+Signature: 2VzNc6JKu6AZag4HBbTKNwCA661hHKutHy9ddQQVMYWW8X16ZcRz6JJhsKvsxj21AVC4ucRSqzRF7umqEdgmoZ4E
+

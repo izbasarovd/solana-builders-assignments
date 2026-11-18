@@ -1,0 +1,10 @@
+{
+  "name": "Builders Week7",
+  "symbol": "BW7",
+  "description": "Учебный токен недели 7 курса Solana Builders (localnet)",
+  "image": "",
+  "attributes": [
+    { "trait_type": "network", "value": "localnet" },
+    { "trait_type": "program", "value": "Token-2022" }
+  ]
+}

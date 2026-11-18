@@ -1,0 +1,32 @@
+
+> client@1.0.0 start
+> tsx index.ts
+
+Network                      localnet
+RPC                          http://127.0.0.1:8899
+Payer                        DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+Payer SOL                    500000199.9916757
+Mint                         FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+SIG create mint+metadata     4jGFx3JHt7cyVtap4xnCC2TV7yYF3BEgxVqRYAW9bct1196NvqmHJqS69TsKtc8oQq4SAu2CLpN1Rei53NmscTzS
+Payer ATA                    Fn9zHc5g6GvKdGRED82jTrQLQ1Nf75bYuZhpN3bDdsS9
+Recipient                    6zEbGa5Tm8Zd67oVhe6N3QgZBS1Xxuw8tXheHieatZix
+Recipient ATA                8AVWbnNk8QimhEECo5YJAGrb19HcJpFm6nrwYwqmj5Aq
+SIG mintTo 500000            gzk4GBB7LCZmgMEhAbSZNCNbWS1hjYNF6kJDbuPm8evBRSHnyrvk8peVTc49tpNFP6YiR2dZCR3Cormvg6Qz3A6
+SIG transferChecked 250      381BLtQ2YtWNavbs4MfjXJhLcYmbU6hUq836Hyy9pgkBQVbheEqtvUMK5nAfA9bsHNrrEFtR32ygPCXBXQs9H11G
+
+--- getMint
+supply (base units)          500000000000
+decimals                     6
+mintAuthority                DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+freezeAuthority              None
+metadataPointer.authority    DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+metadataPointer.address      FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+--- getTokenMetadata
+updateAuthority              DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+name                         Builders Week7 Client
+symbol                       BW7C
+uri                          http://127.0.0.1:8000/metadata.json
+description                  Token created by TS client, week 7 (localnet)
+--- balances
+payer                        499750
+recipient                    250

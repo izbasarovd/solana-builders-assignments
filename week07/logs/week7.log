@@ -1,0 +1,254 @@
+# run-localnet.log — Week 7 SPL Token / Token-2022
+# NETWORK: LOCALNET (solana-test-validator, http://127.0.0.1:8899) — НЕ devnet
+# date: 2026-11-17T17:12:54Z
+
+== Signatures + solana confirm
+airdrop_100_SOL                        2sU71opHpneCmtDgwbepFMkEUw3pfEurwBNicH2HwnmN7ctnxWqpvHqwnzCNtaDrsmcyEnNeesrK2t77B3HZ5x69   Finalized
+cli_create_token                       2nHATwLrV6y5ZBkiuihYNC2KrQLrZ3afSg3oXM4W7i9nEJ76SELUGj7D48947YPfij3vVSa9SVwHbXcw3mFAY7cN   Finalized
+cli_initialize_metadata                kmVL9CrQgT27Rfrj69XPMyePo7Jc9S2ZBfPoELQCvcTiZuobr2zFe5gRoyBz5fCiExfXWxce1QuZU7f1JBEegGG    Finalized
+cli_update_metadata_description        2VzNc6JKu6AZag4HBbTKNwCA661hHKutHy9ddQQVMYWW8X16ZcRz6JJhsKvsxj21AVC4ucRSqzRF7umqEdgmoZ4E   Finalized
+cli_create_account_ATA                 2Cz22LQzDtidyDuBEDiF8wM9TcuEQb7JsCx78DT5qXLyEw9Yfw9hxhpRHS1x1uwgDrCSKDMrbzJJm51moJiKqY6B   Finalized
+cli_mint_1000000                       2hnFHR4crwwHm6FFKCYCfcoRWHBtsL5QGCccnVJiHJpqjkhHpUCNshFDMDL8q8BZxJTWQzjfZ5o8aEXqzEGZQo4i   Finalized
+cli_transfer_1000_fund_recipient       5hSpQ5k9XuLVxhtbVvRMQeaMt6mp7V4zpSwPLE7Hcd9nH18PoFJU5xeELMX9LhATVyfBMfxKvd9RW5yxDNLqBzV1   Finalized
+client_create_mint_pointer_metadata    4jGFx3JHt7cyVtap4xnCC2TV7yYF3BEgxVqRYAW9bct1196NvqmHJqS69TsKtc8oQq4SAu2CLpN1Rei53NmscTzS   Finalized
+client_mintTo_500000                   gzk4GBB7LCZmgMEhAbSZNCNbWS1hjYNF6kJDbuPm8evBRSHnyrvk8peVTc49tpNFP6YiR2dZCR3Cormvg6Qz3A6    Finalized
+client_transferChecked_250             381BLtQ2YtWNavbs4MfjXJhLcYmbU6hUq836Hyy9pgkBQVbheEqtvUMK5nAfA9bsHNrrEFtR32ygPCXBXQs9H11G   Finalized
+
+== CLI output
+Creating token BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP under program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb
+To initialize metadata inside the mint, please run `spl-token initialize-metadata BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP <YOUR_TOKEN_NAME> <YOUR_TOKEN_SYMBOL> <YOUR_TOKEN_URI>`, and sign with the mint authority.
+
+Address:  BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+Decimals:  6
+
+Signature: 2nHATwLrV6y5ZBkiuihYNC2KrQLrZ3afSg3oXM4W7i9nEJ76SELUGj7D48947YPfij3vVSa9SVwHbXcw3mFAY7cN
+
+
+Signature: kmVL9CrQgT27Rfrj69XPMyePo7Jc9S2ZBfPoELQCvcTiZuobr2zFe5gRoyBz5fCiExfXWxce1QuZU7f1JBEegGG
+
+
+Signature: 2VzNc6JKu6AZag4HBbTKNwCA661hHKutHy9ddQQVMYWW8X16ZcRz6JJhsKvsxj21AVC4ucRSqzRF7umqEdgmoZ4E
+
+Creating account 7Nx7HrT2Kn5ebzT8WUx8L2Luad87sphSYCkwzvLh3UnV
+
+Signature: 2Cz22LQzDtidyDuBEDiF8wM9TcuEQb7JsCx78DT5qXLyEw9Yfw9hxhpRHS1x1uwgDrCSKDMrbzJJm51moJiKqY6B
+
+Minting 1000000 tokens
+  Token: BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+  Recipient: 7Nx7HrT2Kn5ebzT8WUx8L2Luad87sphSYCkwzvLh3UnV
+
+Signature: 2hnFHR4crwwHm6FFKCYCfcoRWHBtsL5QGCccnVJiHJpqjkhHpUCNshFDMDL8q8BZxJTWQzjfZ5o8aEXqzEGZQo4i
+
+Transfer 1000 tokens
+  Sender: 7Nx7HrT2Kn5ebzT8WUx8L2Luad87sphSYCkwzvLh3UnV
+  Recipient: 6zEbGa5Tm8Zd67oVhe6N3QgZBS1Xxuw8tXheHieatZix
+  Recipient associated token account: 58mCFvTSGCYCZmQHJXh4hu5Gydp9fu5K2g1fVrk2rjGD
+  Funding recipient: 58mCFvTSGCYCZmQHJXh4hu5Gydp9fu5K2g1fVrk2rjGD
+
+Signature: 5hSpQ5k9XuLVxhtbVvRMQeaMt6mp7V4zpSwPLE7Hcd9nH18PoFJU5xeELMX9LhATVyfBMfxKvd9RW5yxDNLqBzV1
+
+
+== Client output (cd client && npm start)
+
+> client@1.0.0 start
+> tsx index.ts
+
+Network                      localnet
+RPC                          http://127.0.0.1:8899
+Payer                        DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+Payer SOL                    500000199.9916757
+Mint                         FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+SIG create mint+metadata     4jGFx3JHt7cyVtap4xnCC2TV7yYF3BEgxVqRYAW9bct1196NvqmHJqS69TsKtc8oQq4SAu2CLpN1Rei53NmscTzS
+Payer ATA                    Fn9zHc5g6GvKdGRED82jTrQLQ1Nf75bYuZhpN3bDdsS9
+Recipient                    6zEbGa5Tm8Zd67oVhe6N3QgZBS1Xxuw8tXheHieatZix
+Recipient ATA                8AVWbnNk8QimhEECo5YJAGrb19HcJpFm6nrwYwqmj5Aq
+SIG mintTo 500000            gzk4GBB7LCZmgMEhAbSZNCNbWS1hjYNF6kJDbuPm8evBRSHnyrvk8peVTc49tpNFP6YiR2dZCR3Cormvg6Qz3A6
+SIG transferChecked 250      381BLtQ2YtWNavbs4MfjXJhLcYmbU6hUq836Hyy9pgkBQVbheEqtvUMK5nAfA9bsHNrrEFtR32ygPCXBXQs9H11G
+
+--- getMint
+supply (base units)          500000000000
+decimals                     6
+mintAuthority                DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+freezeAuthority              None
+metadataPointer.authority    DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+metadataPointer.address      FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+--- getTokenMetadata
+updateAuthority              DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+name                         Builders Week7 Client
+symbol                       BW7C
+uri                          http://127.0.0.1:8000/metadata.json
+description                  Token created by TS client, week 7 (localnet)
+--- balances
+payer                        499750
+recipient                    250
+
+== solana confirm -v (CLI transfer)
+RPC URL: http://localhost:8899
+Default Signer Path: /Users/valentin/solana-builders-3/keys/main.json
+Commitment: confirmed
+
+Transaction executed in slot 260:
+  Block Time: 2026-11-17T22:11:18+05:00
+  Version: legacy
+  Recent Blockhash: 8C8Dc5hi31ZcbpD1hTV5Se5wRYn9piyaneUbFLN4h36o
+  Signature 0: 5hSpQ5k9XuLVxhtbVvRMQeaMt6mp7V4zpSwPLE7Hcd9nH18PoFJU5xeELMX9LhATVyfBMfxKvd9RW5yxDNLqBzV1
+  Account 0: srw- DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc (fee payer)
+  Account 1: -rw- 58mCFvTSGCYCZmQHJXh4hu5Gydp9fu5K2g1fVrk2rjGD
+  Account 2: -rw- 7Nx7HrT2Kn5ebzT8WUx8L2Luad87sphSYCkwzvLh3UnV
+  Account 3: -r-- 11111111111111111111111111111111
+  Account 4: -r-x ComputeBudget111111111111111111111111111111
+  Account 5: -r-x TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb
+  Account 6: -r-- 6zEbGa5Tm8Zd67oVhe6N3QgZBS1Xxuw8tXheHieatZix
+  Account 7: -r-x ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL
+  Account 8: -r-- BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+  Instruction 0
+    Program:   ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL (7)
+    Account 0: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc (0)
+    Account 1: 58mCFvTSGCYCZmQHJXh4hu5Gydp9fu5K2g1fVrk2rjGD (1)
+    Account 2: 6zEbGa5Tm8Zd67oVhe6N3QgZBS1Xxuw8tXheHieatZix (6)
+    Account 3: BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP (8)
+    Account 4: 11111111111111111111111111111111 (3)
+    Account 5: TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb (5)
+    Data: [1]
+  Instruction 1
+    Program:   TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb (5)
+    Account 0: 7Nx7HrT2Kn5ebzT8WUx8L2Luad87sphSYCkwzvLh3UnV (2)
+    Account 1: BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP (8)
+    Account 2: 58mCFvTSGCYCZmQHJXh4hu5Gydp9fu5K2g1fVrk2rjGD (1)
+    Account 3: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc (0)
+    Data: [12, 0, 202, 154, 59, 0, 0, 0, 0, 6]
+  Instruction 2
+    Program:   ComputeBudget111111111111111111111111111111 (4)
+    Data: [2, 46, 88, 0, 0]
+  Status: Ok
+    Fee: ◎0.000005
+    Account 0 balance: ◎500000199.993754745 -> ◎500000199.991675675
+    Account 1 balance: ◎0 -> ◎0.00207408
+    Account 2 balance: ◎0.00207408
+    Account 3 balance: ◎0.000000001
+    Account 4 balance: ◎0.000000001
+    Account 5 balance: ◎0.00114144
+    Account 6 balance: ◎0
+    Account 7 balance: ◎0.7319136
+    Account 8 balance: ◎0.0041412
+  Compute Units Consumed: 22574
+  Log Messages:
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]
+    Program log: CreateIdempotent
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb invoke [2]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb consumed 1444 of 14232 compute units
+    Program return: TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb qgAAAAAAAAA=
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb invoke [2]
+    Program log: Instruction: InitializeImmutableOwner
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb consumed 674 of 7966 compute units
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb invoke [2]
+    Program log: Instruction: InitializeAccount3
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb consumed 2027 of 4955 compute units
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 19950 of 22574 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb invoke [1]
+    Program log: Instruction: TransferChecked
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb consumed 2474 of 2624 compute units
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+
+Finalized
+
+== solana confirm -v (client transferChecked)
+RPC URL: http://localhost:8899
+Default Signer Path: /Users/valentin/solana-builders-3/keys/main.json
+Commitment: confirmed
+
+Transaction executed in slot 362:
+  Block Time: 2026-11-17T22:12:07+05:00
+  Version: legacy
+  Recent Blockhash: GNdd38q785XEC9ezeD4X5BB7zqdUDxtHDY2p1DrxgBkt
+  Signature 0: 381BLtQ2YtWNavbs4MfjXJhLcYmbU6hUq836Hyy9pgkBQVbheEqtvUMK5nAfA9bsHNrrEFtR32ygPCXBXQs9H11G
+  Account 0: srw- DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc (fee payer)
+  Account 1: -rw- 8AVWbnNk8QimhEECo5YJAGrb19HcJpFm6nrwYwqmj5Aq
+  Account 2: -rw- Fn9zHc5g6GvKdGRED82jTrQLQ1Nf75bYuZhpN3bDdsS9
+  Account 3: -r-- FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+  Account 4: -r-x TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb
+  Instruction 0
+    Program:   TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb (4)
+    Account 0: Fn9zHc5g6GvKdGRED82jTrQLQ1Nf75bYuZhpN3bDdsS9 (2)
+    Account 1: FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5 (3)
+    Account 2: 8AVWbnNk8QimhEECo5YJAGrb19HcJpFm6nrwYwqmj5Aq (1)
+    Account 3: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc (0)
+    Data: [12, 128, 178, 230, 14, 0, 0, 0, 0, 6]
+  Status: Ok
+    Fee: ◎0.000005
+    Account 0 balance: ◎500000199.98353529 -> ◎500000199.983530283
+    Account 1 balance: ◎0.00207408
+    Account 2 balance: ◎0.00207408
+    Account 3 balance: ◎0.0039672
+    Account 4 balance: ◎0.00114144
+  Compute Units Consumed: 2474
+  Log Messages:
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb invoke [1]
+    Program log: Instruction: TransferChecked
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb consumed 2474 of 200000 compute units
+    Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+
+Finalized
+
+== spl-token display BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+
+SPL Token Mint
+  Address: BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+  Program: TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb
+  Supply: 1000000000000
+  Decimals: 6
+  Mint authority: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+  Freeze authority: (not set)
+Extensions
+  Metadata Pointer:
+    Authority: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+    Metadata address: BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+  Metadata:
+    Update Authority: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+    Mint: BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP
+    Name: Builders Week7
+    Symbol: BW7
+    URI: http://127.0.0.1:8000/metadata.json
+    description: Учебный токен недели 7 курса Solana Builders (localnet)
+
+
+== spl-token display FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+
+SPL Token Mint
+  Address: FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+  Program: TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb
+  Supply: 500000000000
+  Decimals: 6
+  Mint authority: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+  Freeze authority: (not set)
+Extensions
+  Metadata Pointer:
+    Authority: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+    Metadata address: FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+  Metadata:
+    Update Authority: DC7FBKSEfAxreHVcbPLK3gMYp16Z8Dt3epq4CP1dz8Jc
+    Mint: FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5
+    Name: Builders Week7 Client
+    Symbol: BW7C
+    URI: http://127.0.0.1:8000/metadata.json
+    description: Token created by TS client, week 7 (localnet)
+
+
+== balances (owner DC7F...dz8Jc)
+Token                                         Balance
+-----------------------------------------------------
+BRr5RjPzuacogYUV6ANGMJcTi84t8NaRpSjWuQ7FFKvP  999000
+FJHbLQq8mZC2X5MepxPsiFWTj7hesDxRKukeLHjwJTL5  499750
+
+recipient 6zEbGa5Tm8Zd67oVhe6N3QgZBS1Xxuw8tXheHieatZix BW7:  1000
+recipient 6zEbGa5Tm8Zd67oVhe6N3QgZBS1Xxuw8tXheHieatZix BW7C: 250
