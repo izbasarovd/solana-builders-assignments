@@ -1,0 +1,16 @@
+{
+  "program": "https://explorer.solana.com/address/B7qu1F2A44ULvyf8PGaP4PqBFn7DF3pB7ybyc9X5pz27?cluster=devnet",
+  "testToken": "https://explorer.solana.com/address/3o7oku4Hz8kmC3qqtPqzuaVceUPT1gYZBr61k1GdsvDm?cluster=devnet",
+  "jar1": "https://explorer.solana.com/address/7oBqg4GCJEKaMw3LsDWUMAgAAEXjR5thF24pLSHVjZxS?cluster=devnet",
+  "txCreate1": "https://explorer.solana.com/tx/WRgHz9ya58kLmRBUGLwdzW8GpoQnNMLKqfFfjZMsruCZTmRpfyrCM9FhDi23aKPEVpjL6B7o4KqP27vNMPNJc9M?cluster=devnet",
+  "txGiveMe60": "https://explorer.solana.com/tx/nP9nfMCaZzJh9nJhg2WiZF3JBHKpSXhMVDy8FTKxbKgB4AB7JVQ5oVw33QZvmVEafFphVf1fgvaPnmrJUfxJm8j?cluster=devnet",
+  "txGiveFriend50": "https://explorer.solana.com/tx/2my9ksbbtmCzzBimZ9WUxY778MwfNcmhQtReDjWR3YQCL8rQ7K1uYakRwncufLYA1N4g5edmaq4KBH5RwSn7AYVm?cluster=devnet",
+  "txClaim110": "https://explorer.solana.com/tx/2DLMQonqXWwQvsHXbmLXuVrmrnwpBaZmRGyLMz5QsaaZkMQ63vAkiBrcTa6hxP3xJYWxB8nGNApJbhqqP2YkoA26?cluster=devnet",
+  "jar2": "https://explorer.solana.com/address/AW3Boci5ZTjRo15RG7Xc7TnjRH9BxYSnj8dX425yxPAW?cluster=devnet",
+  "txCancel2": "https://explorer.solana.com/tx/45fyRTFJprhsMSDSaLYvfcb9dcBvVzmUv3Sk2EDgiyrU6RJhB7vroZfq9GTh6HTufeVk3CvuZrsYjEcDHkN3MrY2?cluster=devnet",
+  "txRefund2": "https://explorer.solana.com/tx/2syMx6PuqEyTL6MPRoewR68SNb9yzUN3pxFtVS8dyDW7TwP14uq2QrFvHYMNsJaNjuopaX5eAJCwMgGnWwMCd9YD?cluster=devnet",
+  "jar3": "https://explorer.solana.com/address/8LPy8Mc8tYxL9BFWGZsCuouXHmyAqck9rSr65Zyc68Bo?cluster=devnet",
+  "txRefundAfterDeadline3": "https://explorer.solana.com/tx/4QNsHbY7zr2WPYr3RYZkK6aXcWrbKGwDjrTZP7HNheHRT81Gos9rs6msSnSfVtDHpNNoXVcptDQjDd8P3VNoWz38?cluster=devnet",
+  "demoJar": "BRCV8NagZ2vwz7eWbyFnQozAR5xcVhyFBn3CK1aky9QF",
+  "demoMint": "3o7oku4Hz8kmC3qqtPqzuaVceUPT1gYZBr61k1GdsvDm"
+}
